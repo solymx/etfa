@@ -1,33 +1,33 @@
 ﻿股票代號,股票名稱,股數,權重
-2330,台積電,18000,8.8051
-GOOGL US,Alphabet 公司,3000,6.1244
-CRWD US,Crowdstrike控股公司,3000,5.7364
-MSFT US,Microsoft Corp,1600,5.1503
-AMZN US,AMAZON. COM INC,2800,5.0978
-LLY US,禮來公司,450,4.584
-AMD US,超微半導體公司,1400,4.5179
-MU US,美光科技公司,800,4.1608
-AVGO US,博通公司,1800,4.0839
-NET US,Cloudflare公司,1200,3.2963
-LITE US,魯門特姆控股公司,780,3.2242
-AAPL US,蘋果公司,1250,3.0926
-BE US,布魯姆能源公司,2000,3.0832
-PLTR US,帕蘭提爾科技公司,2000,2.5454
-JPM US,摩根大通銀行,1100,2.501
-ETN US,伊頓公開有限公司,1000,2.452
-SNOW US,Snowflake公司,1100,2.307
-NVDA US,輝達,2000,1.9859
-ASML NA,艾司摩爾控股公司,200,1.9091
-MA US,萬事達卡,350,1.6726
-2454,聯發科,2000,1.6667
-SU FP,施奈德電機公司,900,1.6089
-ANET US,Arista網路公司,1100,1.5426
-RBRK US,Rubrik Inc,1400,1.2283
-SKHY US,愛思開海力士公司,1200,1.1358
-GEV US,奇異維諾瓦公司,200,1.1233
-IFX GY,英飛凌科技股份有限公司,2500,0.9087
-META US,Meta平台公司,200,0.8952
-TSLA US,特斯拉公司,300,0.8812
-P US,愛惠浦公司,700,0.5629
-JAZZ US,爵士製藥公眾有限公司,300,0.5546
-CRDO US,Credo Technology Group Holding,331,0.2421
+2330,台積電,18000,8.5903
+GOOGL US,Alphabet 公司,3000,6.35
+CRWD US,Crowdstrike控股公司,3000,5.417
+MSFT US,Microsoft Corp,1600,5.3972
+AMZN US,AMAZON. COM INC,2800,5.2575
+LLY US,禮來公司,450,4.7287
+AMD US,超微半導體公司,1400,4.4148
+AVGO US,博通公司,1800,4.1075
+MU US,美光科技公司,800,3.9906
+AAPL US,蘋果公司,1250,3.2133
+NET US,Cloudflare公司,1200,3.1981
+LITE US,魯門特姆控股公司,780,3.1689
+BE US,布魯姆能源公司,2000,2.8728
+PLTR US,帕蘭提爾科技公司,2000,2.6123
+JPM US,摩根大通銀行,1100,2.5471
+ETN US,伊頓公開有限公司,1000,2.4143
+SNOW US,Snowflake公司,1100,2.2861
+ASML NA,艾司摩爾控股公司,200,1.9473
+NVDA US,輝達,2000,1.9254
+MA US,萬事達卡,350,1.7367
+2454,聯發科,2000,1.6614
+SU FP,施奈德電機公司,900,1.6345
+ANET US,Arista網路公司,1100,1.5471
+RBRK US,Rubrik Inc,1400,1.1377
+SKHY US,愛思開海力士公司,1200,1.1005
+GEV US,奇異維諾瓦公司,200,1.0761
+META US,Meta平台公司,200,0.9572
+IFX GY,英飛凌科技股份有限公司,2500,0.9038
+TSLA US,特斯拉公司,300,0.8124
+JAZZ US,爵士製藥公眾有限公司,300,0.5627
+P US,愛惠浦公司,700,0.5571
+CRDO US,Credo Technology Group Holding,331,0.2313
